@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" data-duration="4">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#102540"/><stop offset=".68" stop-color="#288b91"/><stop offset="1" stop-color="#f6bb79"/>
+  </linearGradient>
+  <path id="spark" d="M0 -12Q1 -1 9 0Q1 1 0 12Q-1 1 -9 0Q-1 -1 0 -12" fill="#fff7a8"/>
+  <g id="ear">
+    <circle r="40" fill="#ee9757"/><circle r="30" fill="#532e41"/><path d="M-29 -8Q6 -19 18 21L-21 29Z" fill="#be5550"/>
+  </g>
+  <path id="leaf" d="M0 0Q-36 -102 -135 -164Q-94 -91 0 0" fill="#092238"/>
+</defs>
+<path fill="url(#sky)" d="M0 0H960V540H0Z"/>
+<circle cx="735" cy="157" r="112" fill="#ffe9ae"/>
+<circle cx="735" cy="157" r="124" fill="none" stroke="#f8df97" opacity=".6"/>
+<g fill="#b6ede0" opacity=".48" id="mist">
+  <path d="M525 194L698 182L736 186L816 178L972 194Z"/>
+  <path d="M-80 130L120 116L156 120L184 105L224 110L405 130Z"/>
+  <path d="M619 222L765 212L908 222Z"/>
+</g>
+<g id="lights"/>
+<path fill="#23566a" d="M0 307L179 245L318 324L533 318L798 251L960 294V540H0Z"/>
+<path fill="#15384b" d="M0 351L132 320L448 402L860 318L960 342V540H0Z"/>
+<g fill="#112b40">
+  <path d="M95 363L110 268L48 222L111 252L130 206L125 252L200 224L124 271L131 365Z"/>
+  <path d="M-40 232Q-13 206 30 218Q29 194 90 197Q122 174 162 202Q213 201 236 224L127 233Z"/>
+</g>
+<path fill="#092238" d="M146 540Q185 402 372 370L658 405L797 540Z"/>
+<g id="lion">
+  <path fill="#101b33" d="M247 505L281 403L223 420L292 288L235 321L291 170L278 112L358 107L397 44L445 61L503 19L538 61L620 46L615 80L702 119L678 176L739 267L688 250L754 388L696 374L749 523L509 615Z"/>
+  <path fill="#184557" d="M257 293L320 132L388 112L350 174L411 114L490 55L449 135L347 243L281 355L319 251Z"/>
+  <path fill="#25717a" d="M299 193L332 124L397 87L357 144ZM390 106L454 56L413 111Z"/>
+  <path fill="#1c4055" d="M560 82L673 137L678 204L717 245L634 215L680 312L627 265L654 408L557 324Z"/>
+  <path fill="#16374d" d="M315 313L371 222L380 373L400 472L349 410L320 464Z"/>
+  <path fill="#23596a" d="M385 373L437 483L463 433L484 558L517 462L560 513L608 379Z"/>
+  <use href="#ear" x="362" y="171"/><use href="#ear" x="623" y="166"/>
+  <path fill="#d46640" d="M365 198L401 130L490 102L575 129L620 193L604 244L625 303L564 361L534 413L460 411L402 347L368 326L389 260Z"/>
+  <path fill="#f3a545" d="M368 193L413 134L496 105L578 138L617 193L590 249L607 288L546 334L449 335L378 289L399 251Z"/>
+  <path fill="#ffe29b" d="M426 204L499 236L566 195L538 244L560 309L488 346L445 297L465 243Z"/>
+  <path fill="#c55339" d="M472 124L498 170L526 120L497 137Z"/>
+  <use href="#spark" transform="translate(498 181) scale(1.3)"/>
+  <path fill="#662d31" d="M387 204Q437 181 474 232L431 209ZM524 230Q566 180 605 202L565 208Z"/>
+  <g id="eyes">
+    <path fill="#192036" d="M394 224L470 242Q423 282 394 224ZM527 242L602 222Q572 279 527 242Z"/>
+    <path fill="#c8ffad" d="M408 231L460 244Q423 264 408 231ZM537 244L589 230Q571 261 537 244Z"/>
+    <g id="pupils" fill="#10263b">
+      <ellipse cx="434" cy="240" rx="6" ry="12"/><ellipse cx="562" cy="240" rx="6" ry="12"/>
+    </g>
+  </g>
+  <path fill="#dc7936" d="M498 223L522 308L472 312Z"/>
+  <path fill="#ffe8ac" d="M446 337Q438 407 499 411Q558 407 550 337Z"/>
+  <path fill="#451e34" d="M436 334Q500 430 564 334Z"/>
+  <g fill="#fff2c6"><ellipse cx="463" cy="331" rx="49" ry="33"/><ellipse cx="532" cy="331" rx="49" ry="33"/></g>
+  <path fill="#342137" d="M460 300Q496 287 536 300L499 336Z"/>
+  <path fill="#a9564d" d="M467 300L527 300L499 309Z"/>
+  <path d="M499 329V344M466 356Q486 365 499 343Q516 365 534 355" fill="none" stroke="#342137" stroke-width="5"/>
+  <path d="M451 327L345 311M450 340L354 356M546 330L650 311M547 340L639 356" stroke="#fff4ca" stroke-width="3"/>
+</g>
+<g id="grass"/>
+<g id="flies"/>
+<script><![CDATA[
+const get = id => document.getElementById(id);
+function use(parent, shape) {
+  const node = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+  node.setAttribute('href', '#' + shape);
+  get(parent).append(node);
+  return node;
+}
+const lights = Array.from({length:46}, (_, i) => use(i < 30 ? 'lights' : 'flies', 'spark'));
+const leaves = Array.from({length:24}, () => use('grass','leaf'));
+let preview;
+window.renderFrame = ({time}) => {
+  cancelAnimationFrame(preview);
+  const a = time*Math.PI/2;
+  const {sin, cos} = Math;
+  const move = (node, transform) => node.setAttribute('transform',transform);
+  move(get('lion'), 'translate(0 '+(7*sin(a))+') rotate('+(-5*cos(a))+' 497 380)');
+  move(get('mist'), 'translate('+(38*sin(a))+' 0)');
+  const blink = Math.min(1, Math.abs(time-1.4)*7);
+  move(get('eyes'), 'translate(0 242) scale(1 '+(.1+.9*blink)+') translate(0 -242)');
+  move(get('pupils'), 'translate('+(9*Math.tanh(4*cos(a)))+' 0)');
+  lights.forEach((node,i) => {
+    const x = (i*163)%960+22*sin(a+i);
+    const y = (i<30 ? i*47%207 : 328+i*67%214) + 24*cos(a+i*4);
+    const size = (i<30 ? .35 : .85) * (.68+.32*sin(2*a+i));
+    move(node,'translate('+x+' '+y+') scale('+size+')');
+  });
+  leaves.forEach((node,i) => {
+    const x = i*43;
+    const size = .38+.88*Math.abs(x-490)/490;
+    move(node,'translate('+x+' 555) scale('+(i%2 ? size : -size)+' '+size+') rotate('+(i%5*9-18+9*sin(2*a+i*.23))+')');
+  });
+};
+function play(ms) {
+  window.renderFrame({time:ms/1000%4});
+  preview = requestAnimationFrame(play);
+}
+play(0);
+]]></script>
+</svg>
