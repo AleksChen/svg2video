@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-duration="16">
+<defs>
+  <linearGradient id="day" x2="0" y2="1">
+    <stop stop-color="#278fa9"/><stop offset=".5" stop-color="#9fdbce"/><stop offset=".85" stop-color="#ffe1a1"/>
+  </linearGradient>
+  <linearGradient id="night" x2="0" y2="1">
+    <stop stop-color="#121c49"/><stop offset=".56" stop-color="#604a88"/><stop offset="1" stop-color="#ff9766"/>
+  </linearGradient>
+  <radialGradient id="glow">
+    <stop stop-color="#fffbc6" stop-opacity=".85"/><stop offset="1" stop-color="#ffdf83" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="paint" x2=".15" y2="1">
+    <stop stop-color="#ffea92"/><stop offset=".24" stop-color="#ff9b28"/><stop offset=".6" stop-color="#ff5629"/><stop offset="1" stop-color="#9f2634"/>
+  </linearGradient>
+  <linearGradient id="glass" x2=".6" y2="1">
+    <stop stop-color="#afebde"/><stop offset=".6" stop-color="#467b88"/><stop offset="1" stop-color="#26394f"/>
+  </linearGradient>
+  <g id="cloud">
+    <path fill="#ffe4bd" d="M-225 4Q-207 -9 -160 -8Q-143 -35 -114 -27Q-88 -79 -20 -58Q32 -135 98 -42Q125 -54 148 -16Q182 -19 201 0L260 4Z"/>
+    <path fill="#ffffe7" d="M-200 0Q-143 -18 -92 -9Q-79 -49 -25 -40Q9 -51 30 -22Q75 -66 130 -10L184 0Z"/>
+    <path d="M-190 16H58M116 24H228" stroke="#ffeed3" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <path id="glint" d="M0 -19Q2 -2 13 0Q2 2 0 19Q-2 2 -13 0Q-2 -2 0 -19" fill="#fffad4"/>
+  <g id="tower" fill="#132f43">
+    <path d="M-8 0L-3 -320H3L9 0ZM-69 -263H69V-253H-69ZM-52 -225H52V-216H-52Z"/>
+    <path d="M-60 -280v19m120 -19v19m-100 20v21m80 -21v21M-60 -257L0 -210L60 -257" fill="none" stroke="#132f43" stroke-width="5"/>
+    <circle cy="-320" r="5" fill="#ff7950"/>
+  </g>
+  <g id="pine">
+    <path d="M0 -90L-16 -49L-8 -51L-23 -23L-13 -26L-27 0H27L13 -26L23 -23L8 -51L16 -49Z"/>
+  </g>
+</defs>
+<rect width="1280" height="720" fill="url(#day)"/>
+<rect id="dusk" width="1280" height="720" fill="url(#night)"/>
+<g id="stars"/>
+<g id="sun">
+  <circle r="330" fill="url(#glow)"/><circle r="112" fill="#fff9ce"/>
+  <circle r="127" fill="none" stroke="#fff9ce" opacity=".5"/>
+</g>
+<g id="skyClouds"/>
+<g id="world">
+  <g id="hills"/>
+  <g id="haze"/>
+  <g id="speed"/>
+  <g id="gateBack"/>
+  <g id="flight">
+    <g id="vapor"/>
+    <g stroke="#232d40" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Far wing, fuselage and cockpit -->
+      <path d="M-20 24L135 -64Q171 -75 215 -60L120 26Z" fill="#ce4731"/>
+      <path d="M-213 -16L-258 -101Q-261 -114 -243 -113L-224 -111Q-210 -110 -160 -35Z" fill="url(#paint)"/>
+      <path d="M-249 -83L-207 -81L-197 -67L-242 -69Z" fill="#ffedb7" stroke="none"/>
+      <path d="M-248 -28Q-137 -46 -52 -49Q68 -67 149 -42Q182 -18 157 44Q98 89 -24 55L-240 5Q-263 -1 -248 -28Z" fill="url(#paint)"/>
+      <path d="M-240 -12Q-102 -20 28 17L10 33Z" fill="#ffeda6" stroke="none"/>
+      <path d="M-243 1Q-63 22 41 48Q103 57 159 27Q117 88 -20 54Z" fill="#a52b35" stroke="none"/>
+      <path d="M-235 -17L-297 -3Q-302 7 -259 10L-180 -8Z" fill="#ffc751"/>
+      <ellipse cx="1" cy="-43" rx="94" ry="23" fill="#412c38"/>
+      <path d="M-83 -32Q-76 -106 -18 -97Q40 -94 48 -35Z" fill="#6b3832"/>
+      <path id="scarf" fill="#ec3543"/>
+      <g id="pilot">
+        <path d="M-49 -36Q-46 -86 -8 -80Q37 -85 54 -33Z" fill="#91452f"/>
+        <path d="M-74 -114L-78 -184Q-74 -193 -34 -164Q0 -178 31 -161L65 -184Q80 -194 72 -109Q90 -58 30 -47Q-70 -32 -74 -114Z" fill="#fff0cf"/>
+        <path d="M-71 -173L-50 -152L-67 -139ZM62 -171L39 -153L62 -129Z" fill="#ff9981" stroke="none"/>
+        <path d="M-66 -87Q-33 -45 45 -65Q17 -36 -41 -51Z" fill="#e5b780" stroke="none"/>
+        <path d="M-76 -80Q-109 -160 -46 -182Q24 -213 71 -143L70 -120Q18 -152 -43 -116L-47 -77Z" fill="#975235"/>
+        <path d="M-76 -117Q-68 -176 -13 -180" stroke="#db9251" fill="none" stroke-width="8"/>
+        <circle cx="-61" cy="-103" r="25" fill="#593b36"/><circle cx="-61" cy="-103" r="15" fill="#db9954"/>
+        <g fill="url(#glass)">
+          <rect x="-39" y="-171" width="61" height="44" rx="18" transform="rotate(-8 -9 -149)"/>
+          <rect x="28" y="-172" width="44" height="42" rx="16" transform="rotate(9 50 -151)"/>
+        </g>
+        <path d="M-25 -144l15 -16m-4 19l8 -9m46 6l13 -15" stroke="#fffbdd"/>
+        <g id="eyes" fill="#222839" stroke="none">
+          <ellipse cx="1" cy="-103" rx="6" ry="11"/><ellipse cx="54" cy="-104" rx="5" ry="10"/>
+          <circle cx="3" cy="-108" r="2" fill="white"/><circle cx="56" cy="-109" r="2" fill="white"/>
+        </g>
+        <path d="M23 -93L32 -93L28 -89Z" fill="#302b36" stroke-width="3"/>
+        <path d="M15 -83Q21 -77 28 -88Q34 -78 41 -84" fill="none" stroke-width="3"/>
+        <path d="M-23 -87h13m68 0h9" stroke="#ff9573" stroke-width="7"/>
+        <path d="M-47 -62Q-15 -48 38 -58L34 -40Q-7 -26 -52 -45Z" fill="#ef3c3c"/>
+      </g>
+      <path d="M66 -41L52 -98Q92 -100 114 -39Z" fill="#b2ede4" fill-opacity=".72"/>
+      <path d="M-93 -39Q-5 -14 85 -42" stroke="#ffbf60" stroke-width="10" fill="none"/>
+      <path d="M12 -32Q6 -62 36 -58Q54 -56 48 -34Q32 -27 12 -32Z" fill="#fff1c6"/>
+      <path d="M21 -33v-9m13 9v-10" stroke-width="3"/>
+      <circle cx="-124" cy="0" r="25" fill="#fff6cb"/><circle cx="-124" r="14" fill="#ec4436" stroke="none"/>
+      <path d="M-84 40L56 23L-106 114Q-175 122 -218 100Z" fill="url(#paint)"/>
+      <path d="M-173 83L-69 82L-99 99L-205 99Z" fill="#fff0b5" stroke="none"/>
+      <path d="M125 -45Q164 -46 175 -32L175 31Q168 49 126 54Q141 6 125 -45Z" fill="#394556"/>
+      <path d="M145 -35Q159 3 145 42" stroke="#89969a" fill="none"/>
+      <path d="M92 -14h18M92 -2h18M92 10h18" stroke="#862b25"/>
+      <g id="prop">
+        <ellipse cx="191" cy="0" rx="17" ry="146" fill="#fff8ce" opacity=".28" stroke="none"/>
+        <path id="blade" d="M191 0Q159 -151 191 -147Q213 -135 191 0Q226 145 191 147Q171 139 191 0" fill="#fff4bf" stroke="none"/>
+      </g>
+      <path d="M171 -21Q217 -19 225 0Q216 19 171 21Z" fill="url(#paint)"/>
+    </g>
+  </g>
+  <g id="gateFront"/>
+  <g id="sparks"/>
+</g>
+<g id="foreground"/>
+<rect id="flash" width="1280" height="720" fill="#fff4ca"/>
+<script><![CDATA[
+const get = id => document.getElementById(id);
+const tau = Math.PI * 2;
+const {sin, cos} = Math;
+let seed = 17;
+function random() {
+  seed = (1664525 * seed + 1013904223) >>> 0;
+  return seed / 4294967296;
+}
+function add(parent, tag, attributes) {
+  const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value);
+  parent.append(node);
+  return node;
+}
+function move(node, transform) {
+  node.setAttribute('transform', transform);
+}
+function opacity(node, value) {
+  node.setAttribute('opacity', Math.min(1, Math.max(0, value)));
+}
+function ease(value) {
+  const x = Math.min(1, Math.max(0, value));
+  return x*x*(3-2*x);
+}
+function cycle(value, limit) {
+  return ((value % limit) + limit) % limit;
+}
+const stars = Array.from({length: 88}, () => add(get('stars'), 'use', {
+  href:'#glint', transform:'translate('+random()*1280+' '+random()*470+') scale('+(random()**3*.55+.08)+')'
+}));
+const clouds = Array.from({length: 12}, (_,i) => {
+  const node = add(get(i<8?'skyClouds':'haze'), 'use', {href:'#cloud'});
+  return {node, x:random()*2400, y:i<8?80+random()*290:456+random()*160, size:.36+random()*.98};
+});
+const ridges = ['#589496','#397787','#225469','#15364c'].map((fill, i) => {
+  const belt = add(get('hills'),'g',{fill});
+  const shape = add(belt,'g',{id:'ridge'+i});
+  let line = 'M0 840';
+  for (let x=0; x<=1600; x+=20) {
+    const y = 366+i*98+76*cos(tau*x/800+i)+32*sin(tau*x/320)+random()*23;
+    line += 'L'+x+' '+y;
+    if (i>1) add(shape,'use',{href:'#pine',transform:'translate('+x+' '+(y+20)+') scale('+(.35+random()*.57)+')'});
+  }
+  add(shape,'path',{d:line+'L1600 840Z'});
+  add(belt,'use',{href:'#ridge'+i,x:1600});
+  return belt;
+});
+const poles = add(get('foreground'),'g',{});
+for (let x=0;x<=2700;x+=900) {
+  add(poles,'use',{href:'#tower',x,y:794});
+  for (const y of [535,571]) add(poles,'path',{d:'M'+x+' '+y+'q450 200 900 0',fill:'none',stroke:'#132f43','stroke-width':4});
+}
+const trails = ['#ff7147','#ffcd52','#fffee1','#6af5e6'].map(fill => add(get('vapor'),'path',{fill}));
+const lines = Array.from({length:60},()=>add(get('speed'),'rect',{
+  width:80+random()*550,height:random()*4+1,y:random()*740,fill:'#fffcca'
+}));
+const sparks = Array.from({length:64},()=>add(get('sparks'),'use',{href:'#glint'}));
+for (const side of ['Back','Front']) {
+  const gate = get('gate'+side);
+  const sweep = side==='Front'?1:0;
+  for (const [r,w,color] of [[268,3,'#fff7b0'],[247,25,'#ffad31'],[247,12,'#fffbc2'],[215,4,'#fffebe']]) {
+    add(gate,'path',{d:'M0 -'+r+'A'+r*.38+' '+r+' 0 0 '+sweep+' 0 '+r,
+      stroke:color,'stroke-width':w,fill:'none','stroke-linecap':'round'});
+  }
+  for (let i=0;i<13;i++) {
+    const a = Math.PI*i/12;
+    add(gate,'use',{href:'#glint',x:(sweep?1:-1)*94*sin(a),y:-247*cos(a)});
+  }
+}
+function draw({time:t}) {
+  const phase = tau*t/16;
+  const boost = ease((t-5)/2)-ease((t-10)/2);
+  const distance = (t+5*(ease((t-5)/7)))/21;
+  const night = ease((t-7.7)/.5)-ease((t-12.8)/3);
+  const zoom = ease((t-1.6)/2)-ease((t-4.8)/1.5);
+  const impact = t-8;
+  const shake = Math.exp(-Math.abs(impact)*6)*12;
+  // Pull back for a loop. Keep the nose tangent to the flight path.
+  const turn = tau * ease((t-9.25)/2.35);
+  const wide = ease((t-8.6)/.65)-ease((t-11.6)/.7);
+  const x = wide*(640+200*sin(turn))+(1-wide)*(518+82*sin(phase)+zoom*142+116*boost);
+  const y = wide*(351+112*cos(turn))+(1-wide)*(374+58*sin(phase*2)+29*sin(phase*4)+zoom*65);
+  const size = .63*wide+(1-wide)*(.84+.12*cos(phase)+1.04*zoom+.23*boost);
+  const pitch = Math.atan2(-112*sin(turn),200*cos(turn))*360/tau + (1-wide)*(6*cos(phase*2)+4*cos(phase*4)-boost*7);
+  opacity(get('dusk'),night);
+  opacity(get('stars'),night);
+  stars.forEach((node,i)=>opacity(node,.55+.45*cos(phase*8+i)));
+  move(get('sun'),'translate('+(966-92*sin(phase))+' '+(195+75*sin(phase*2))+')');
+  clouds.forEach(({node,x,y,size},i)=>{
+    move(node,'translate('+(cycle(x-distance*2400*(i<8?1:3),2400)-540)+' '+y+') scale('+size+')');
+    opacity(node,(i < 8 ? .68 : .28)*(1-.62*night));
+  });
+  ridges.forEach((node,i)=>move(node,'translate('+(-cycle(distance*1600*(i+1),1600))+' '+(zoom*115)+')'));
+  move(poles,'translate('+(-cycle(distance*900*18,900))+' '+(zoom*250+wide*210)+')');
+  move(get('world'),'translate('+shake*cos(190*t)+' '+shake*sin(220*t)+')');
+  move(get('flight'),'translate('+x+' '+y+') rotate('+pitch+') scale('+size+')');
+  const blink = [1.1,3.42,3.7,7.9,12.5].reduce((v,b)=>Math.min(v,Math.abs(t-b)*14),1);
+  move(get('eyes'),'translate(0 -103) scale(1 '+(.11+.89*blink)+') translate(0 103)');
+  move(get('pilot'),'rotate('+(3*sin(phase*7)-zoom*7)+' 0 -45)');
+  move(get('blade'),'translate(191 0) scale(1 '+cos(phase*99)+') translate(-191 0)');
+  const wave = 16*sin(phase*26);
+  get('scarf').setAttribute('d','M-34 -62Q-112 '+(-80+wave)+' -151 -70T-253 '+(-79-wave)+'L-221 '+(-57-wave)+'L-245 '+(-35-wave)+'Q-175 '+(-78+wave)+' -148 -50T-40 -42Z');
+  trails.forEach((node,i)=>{
+    const y = -10+i*6;
+    const width = 1+boost*24;
+    const bend = (8+25*boost)*sin(phase*9+i*.4);
+    node.setAttribute('d','M-241 '+y+'Q-432 '+(y+bend)+' -650 '+(y+2*bend)+'T-1480 '+(y-75)+'L-1480 '+(y+width*6)+'Q-642 '+(y+bend+width)+' -241 '+(y+3)+'Z');
+  });
+  opacity(get('vapor'),(.2+.8*boost)*(1-wide));
+  opacity(get('speed'),boost*.58);
+  lines.forEach((node,i)=>move(node,'translate('+(cycle(i*813-distance*2400*23,2400)-720)+' 0)'));
+  const gateX = 634-560*impact;
+  for (const side of ['Back','Front']) {
+    move(get('gate'+side),'translate('+gateX+' 374) rotate(-10)');
+  }
+  const burst = Math.max(0,impact);
+  opacity(get('sparks'),impact<0?0:1-burst/2);
+  sparks.forEach((node,i)=>{
+    const angle = i*2.4;
+    const radius = 145+burst*(260+i*8);
+    move(node,'translate('+(634+radius*cos(angle)-burst*220)+' '+(374+radius*sin(angle))+') rotate('+(burst*160)+') scale('+(.4+i%6*.23)+')');
+  });
+  opacity(get('flash'),.92*Math.exp(-Math.abs(impact)*10));
+}
+let preview;
+window.renderFrame = state => {
+  cancelAnimationFrame(preview);
+  draw(state);
+};
+function play(ms) {
+  draw({time:ms/1000%16});
+  preview = requestAnimationFrame(play);
+}
+play(0);
+]]></script>
+</svg>

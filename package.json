@@ -8,7 +8,8 @@
   "scripts": {
     "render": "node render.js",
     "demo": "node render.js examples/orbit.svg out/orbit.mp4",
-    "test": "node --test"
+    "test": "node --test",
+    "showcase": "node examples/sunrail/score.js && node render.js examples/sunrail/flight.svg out/sunrail.mp4 --audio out/sunrail.wav --width 1920 --height 1080"
   },
   "dependencies": {
     "playwright": "1.66.0"

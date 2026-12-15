@@ -5,9 +5,11 @@
 
 Render animated SVGs to H.264 MP4 with a fixed frame clock. Write motion with SVG animations, CSS, or JavaScript. Chromium draws each frame and FFmpeg encodes the video with an optional AAC soundtrack.
 
-![A rocket orbiting a striped planet](examples/orbit.gif)
+[![Sunrail — a cat pilot races through a mountain pass and loops under the stars](examples/sunrail/preview.gif)](https://github.com/AleksChen/svg2video/releases/download/sunrail-demo/sunrail.mp4)
 
-[View the animation source](examples/orbit.svg) · [Contribute](CONTRIBUTING.md) · [Report a bug](https://github.com/AleksChen/svg2video/issues/new/choose)
+**Sunrail** · [Download the 1080p film with sound](https://github.com/AleksChen/svg2video/releases/download/sunrail-demo/sunrail.mp4) · [SVG source](examples/sunrail/flight.svg) · [Original score](examples/sunrail/score.js)
+
+One self-contained SVG drives the pilot, propeller, scarf, four scrolling mountain layers, light gate and flight loop. A JavaScript synthesizer scores the 16-second flight at 120 BPM. The gate crossing lands on frame 240.
 
 ## Quick start
 
@@ -18,10 +20,13 @@ git clone https://github.com/AleksChen/svg2video.git
 cd svg2video
 npm ci
 npx playwright install chromium --only-shell
-npm run demo
+npm run showcase
 ```
 
-Open `out/orbit.mp4` for the six-second demo. The renderer can also use installed Google Chrome or an executable specified by `SVG2VIDEO_CHROME`.
+Open `out/sunrail.mp4` for the finished film. Open `examples/sunrail/flight.svg` directly in a browser for a silent live preview. The artwork and motion are authored in SVG and JavaScript. The optional Python reconstruction tools are unnecessary for this example.
+
+For a smaller first render, run `npm run demo` to create [Orbit](examples/orbit.svg) at `out/orbit.mp4`.
+The renderer can also use installed Google Chrome or an executable specified by `SVG2VIDEO_CHROME`.
 
 ## Reconstruct an image or video
 
