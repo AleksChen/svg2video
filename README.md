@@ -23,6 +23,10 @@ npm run demo
 
 Open `out/orbit.mp4` for the six-second demo. The renderer can also use installed Google Chrome or an executable specified by `SVG2VIDEO_CHROME`.
 
+## Reconstruct an image or video
+
+The [reconstruction guide](docs/reconstruction.md) walks through frame analysis, foreground selection, background repair, SVG tracing and JavaScript choreography. This experimental path uses Python 3.12 and takes object boxes or masks supplied by a person or coding agent. Open the generated SVG for a live preview before exporting MP4.
+
 ## Render a scene
 
 ```sh

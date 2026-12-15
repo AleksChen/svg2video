@@ -34,3 +34,9 @@ jobs:
           ffmpeg -v error -i out/orbit.mp4 -map 0:v -f framemd5 out/a.txt
           ffmpeg -v error -i out/repeat.mp4 -map 0:v -f framemd5 out/b.txt
           diff out/a.txt out/b.txt
+      - name: Test image reconstruction and video analysis
+        if: matrix.node == 22
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install -r requirements.txt
+          .venv/bin/python -m unittest pipeline.test_pipeline
