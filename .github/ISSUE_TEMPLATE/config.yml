@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a vulnerability privately
+    url: https://github.com/AleksChen/svg2video/security/advisories/new
+    about: Share sensitive reports with the maintainers.

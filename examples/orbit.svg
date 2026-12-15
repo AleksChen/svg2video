@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-duration="6">
+  <defs>
+    <radialGradient id="sky" cx=".55" cy=".55" r=".65">
+      <stop stop-color="#31325a"/><stop offset="1" stop-color="#060d23"/>
+    </radialGradient>
+    <linearGradient id="planet" x2=".4" y2="1">
+      <stop stop-color="#fff3b6"/><stop offset=".4" stop-color="#ff9c54"/>
+      <stop offset=".77" stop-color="#ee4962"/><stop offset="1" stop-color="#6a2857"/>
+    </linearGradient>
+    <clipPath id="disc"><circle r="203"/></clipPath>
+    <path id="spark" d="M0 -12Q1 -1 9 0Q1 1 0 12Q-1 1 -9 0Q-1 -1 0 -12" fill="#fff4c5"/>
+    <g id="rings" fill="none">
+      <ellipse rx="420" ry="75" stroke="#fdb787" stroke-width="2"/>
+      <ellipse rx="385" ry="64" stroke="#ffdfaf" stroke-width="12"/>
+      <ellipse rx="353" ry="56" stroke="#ff8964" stroke-width="3"/>
+      <ellipse rx="326" ry="48" stroke="#df686b" stroke-width="6"/>
+    </g>
+    <clipPath id="front"><rect x="-450" width="900" height="110"/></clipPath>
+  </defs>
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <g id="stars"/>
+  <g transform="translate(640 360) rotate(-18)">
+    <ellipse rx="529" ry="218" stroke="#92d8ef" stroke-opacity=".32" stroke-dasharray="4 9" fill="none"/>
+    <g id="far"/>
+    <use href="#rings"/>
+    <circle r="203" fill="url(#planet)"/>
+    <g clip-path="url(#disc)">
+      <g id="clouds" fill="#fff2ba" opacity=".32"/>
+      <path d="M-210 -60 Q-40 180 180 -120L250 240H-240Z" fill="#57154b" opacity=".24"/>
+      <circle r="201" fill="none" stroke="#ffdc85" stroke-width="3" opacity=".6"/>
+    </g>
+    <use href="#rings" clip-path="url(#front)"/>
+    <g id="near"/>
+  </g>
+  <g id="craft">
+    <path id="jet" fill="#52e7ff" d="M-24 -8 L-92 0 -24 8Z"/>
+    <path fill="#ff5353" d="M-5 -6L-36 -27 -30 0 -36 27 -5 6Z"/>
+    <path fill="#fff4d2" d="M-25 -12Q10 -20 40 0Q10 20 -25 12Z"/>
+    <path fill="#df5353" d="M22 -10L40 0 22 10Z"/>
+    <circle r="9" fill="#273558" stroke="#f8ae70" stroke-width="3"/>
+    <circle cx="2" cy="-2" r="3" fill="#76e6fd"/>
+  </g>
+  <script><![CDATA[
+    const el = id => document.getElementById(id);
+    const tau = 2*Math.PI;
+    let seed = 917;
+    function random() {
+      seed = (1664525*seed+1013904223) >>> 0;
+      return seed/4294967296;
+    }
+    for (let i = 0; i < 240; i++) {
+      const star = document.createElementNS('http://www.w3.org/2000/svg','use');
+      star.setAttribute('href','#spark');
+      star.setAttribute('transform','translate('+random()*1280+' '+random()*720+') scale('+(i%19 ? .06+random()*.18 : .85)+')');
+      el('stars').append(star);
+    }
+    for (let i = 0; i < 55; i++) {
+      const cloud = document.createElementNS('http://www.w3.org/2000/svg','rect');
+      cloud.setAttribute('y',random()*390-195);
+      cloud.setAttribute('width',20+random()*130);
+      cloud.setAttribute('height',3+random()*14);
+      cloud.setAttribute('rx',9);
+      cloud.dataset.start = random()*600;
+      el('clouds').append(cloud);
+    }
+    window.renderFrame = ({time}) => {
+      const a = time*tau/6;
+      const x = 529*Math.cos(a), y = 218*Math.sin(a);
+      const angle = Math.atan2(218*Math.cos(a),-529*Math.sin(a))*360/tau;
+      el(y<0?'far':'near').append(el('craft'));
+      el('craft').setAttribute('transform','translate('+x+' '+y+') rotate('+angle+') scale('+(1+.33*Math.sin(a))+')');
+      el('jet').setAttribute('transform','scale('+(1+.18*Math.cos(24*a))+' 1)');
+      for (const cloud of el('clouds').children)
+        cloud.setAttribute('x',(Number(cloud.dataset.start)+100*time)%600-375);
+      Array.from(el('stars').children).forEach((star,i) =>
+        star.setAttribute('opacity',.65+.35*Math.cos(i+2*a)));
+    };
+    window.renderFrame({time:0});
+  ]]></script>
+</svg>

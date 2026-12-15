@@ -1,0 +1,27 @@
+{
+  "name": "svg2video",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "render": "node render.js",
+    "demo": "node render.js examples/orbit.svg out/orbit.mp4",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "playwright": "1.66.0"
+  },
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Render animated SVGs to MP4 with a fixed frame clock, Chromium and FFmpeg.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AleksChen/svg2video.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AleksChen/svg2video/issues"
+  },
+  "homepage": "https://github.com/AleksChen/svg2video"
+}
