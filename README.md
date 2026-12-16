@@ -34,7 +34,7 @@ npx svg2video demo
 
 Open **`out/orbit.mp4`** to watch a six-second orbit at 1280 × 720. The [npm package](https://www.npmjs.com/package/svg2video) includes this scene. The [Doge walkthrough](#from-one-image-to-a-meme-video) uses a separate photo and score.
 
-[Agent Skills](#agent-skills) · [CLI options](#render-a-scene) · [Film gallery](#film-gallery) · [Video reconstruction](#reconstruct-a-reference) · [Help](#troubleshooting)
+[Install the Agent Skill](#agent-skills) · [CLI options](#render-a-scene) · [Film gallery](#film-gallery) · [Video reconstruction](#reconstruct-a-reference) · [Help](#troubleshooting)
 
 ### First-time setup
 
@@ -186,13 +186,36 @@ These counts describe one conversation turn. Use your provider’s usage report 
 
 ## Agent Skills
 
+Give your coding agent a [workflow for writing SVG scenes, rendering MP4s and checking the result](.agents/skills/svg2video/SKILL.md). Choose **one** installation method in the project where you want to make videos.
+
+### Install with the Skills CLI
+
+```sh
+npx skills add AleksChen/svg2video
+```
+
+Select **svg2video**, your agent and **project** scope. To preview the available skills without installing anything, append `--list`. For a specific client, use a command below.
+
+| Client | Project install |
+| --- | --- |
+| Codex | `npx skills add AleksChen/svg2video -p -s svg2video -a codex` |
+| Claude Code | `npx skills add AleksChen/svg2video -p -s svg2video -a claude-code` |
+| Gemini CLI | `npx skills add AleksChen/svg2video -p -s svg2video -a gemini-cli` |
+| Cursor | `npx skills add AleksChen/svg2video -p -s svg2video -a cursor` |
+| GitHub Copilot | `npx skills add AleksChen/svg2video -p -s svg2video -a github-copilot` |
+
+Check the project with `npx skills list -p`. The [Skills CLI](https://github.com/vercel-labs/skills) uses `.agents/skills/svg2video` for the shared skill and links or copies it into `.claude/skills` for Claude Code. Use `npx skills update svg2video -p` to refresh a Skills CLI install.
+
+<details>
+<summary>Alternative · Copy the skill bundled in the svg2video npm package</summary>
+
 Open the folder where your agent will create videos. For repeatable runs in an npm project, save the renderer as a development dependency.
 
 ```sh
 npm install --save-dev svg2video
 ```
 
-Choose **one** command to install the [project skill](https://unpkg.com/svg2video@0.1.0/.agents/skills/svg2video/SKILL.md) for your client.
+Choose **one** command to install the bundled skill for your client.
 
 | Client | Install in the current project |
 | --- | --- |
@@ -204,7 +227,13 @@ Choose **one** command to install the [project skill](https://unpkg.com/svg2vide
 
 Codex, Gemini CLI and Cursor share `.agents/skills/svg2video`. Claude Code uses `.claude/skills/svg2video` and Copilot uses `.github/skills/svg2video`.
 
-Installation writes one SKILL.md in the chosen project. Repeating a command preserves existing edits and reports conflicts. To update a modified skill, compare your copy with the linked source and merge your edits.
+The npm installer copies one file and preserves local edits. To update a modified skill, compare your copy with the bundled version and merge your changes.
+
+</details>
+
+### Try the skill
+
+The skill provides instructions. The first `npx svg2video` run can download the renderer. Check [platform requirements](#first-time-setup) and run `npx svg2video doctor` before rendering.
 
 Start a fresh agent session in that folder. Mention `$svg2video` in Codex, invoke `/svg2video` in Claude Code, or ask your agent to use the svg2video skill. Try this without any external assets.
 
