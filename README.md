@@ -8,13 +8,14 @@ Turn animated SVGs into MP4s with sound on your own machine.<br>
 Built for developers and AI coding agents.
 
 [![npm version](https://img.shields.io/npm/v/svg2video?color=cb3837)](https://www.npmjs.com/package/svg2video)
+[![skills.sh installs](https://skills.sh/b/alekschen/svg2video)](https://skills.sh/alekschen/svg2video/svg2video)
 [![CI](https://github.com/AleksChen/svg2video/actions/workflows/ci.yml/badge.svg)](https://github.com/AleksChen/svg2video/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-31786b)](package.json)
 
 | One photo | One meme |
 | :---: | :---: |
-| ![Muscular Doge sticker on a patterned background](examples/doge/source.jpg) | ![Doge celebrates zero failures, freezes at zero tests found, then starts dancing again](examples/doge/preview.gif) |
+| ![Muscular Doge sticker on a patterned background](examples/doge/source.jpg) | ![Doge celebrates zero failures, freezes at zero tests found, then starts dancing again](https://raw.githubusercontent.com/AleksChen/svg2video/b9c839e603b5f6f17dc436bf69bd204a5312d0ef/examples/doge/preview.gif) |
 
 **0 FAILED.** Cue the confetti. Then the test runner reports **0 TESTS FOUND.**
 
@@ -144,7 +145,7 @@ Open **`out/meme.mp4`** for the eight-second version with sound. For a quick rem
 <summary>Preview the editable robot scene</summary>
 
 <p align="center">
-  <a href="examples/still-green/scene.svg"><img src="examples/still-green/preview.gif" width="540" alt="A robot dances, freezes at zero tests found and goes back to dancing."></a>
+  <a href="examples/still-green/scene.svg"><img src="https://raw.githubusercontent.com/AleksChen/svg2video/b9c839e603b5f6f17dc436bf69bd204a5312d0ef/examples/still-green/preview.gif" width="540" alt="A robot dances, freezes at zero tests found and goes back to dancing."></a>
 </p>
 
 </details>
@@ -280,14 +281,14 @@ Review the code, save it as `scene.svg` and run `npx svg2video render scene.svg 
 
 <div align="center">
 
-<a href="https://github.com/AleksChen/svg2video/releases/download/sunrail-demo/sunrail.mp4"><img src="examples/sunrail/preview.gif" width="760" alt="Sunrail. A cat pilot races through a mountain valley, crosses a glowing gate and loops under the stars."></a>
+<a href="https://github.com/AleksChen/svg2video/releases/download/sunrail-demo/sunrail.mp4"><img src="https://raw.githubusercontent.com/AleksChen/svg2video/b9c839e603b5f6f17dc436bf69bd204a5312d0ef/examples/sunrail/preview.gif" width="760" alt="Sunrail. A cat pilot races through a mountain valley, crosses a glowing gate and loops under the stars."></a>
 
 **Sunrail** · 16 seconds · 480 frames · [Download 1080p with sound](https://github.com/AleksChen/svg2video/releases/download/sunrail-demo/sunrail.mp4) · [SVG](examples/sunrail/flight.svg) · [Score](examples/sunrail/score.js)
 
 </div>
 
 <p align="center">
-  <a href="examples/orbit.svg"><img src="examples/orbit.gif" width="540" alt="A rocket crosses in front of and behind the rings of a planet."></a>
+  <a href="examples/orbit.svg"><img src="https://raw.githubusercontent.com/AleksChen/svg2video/b9c839e603b5f6f17dc436bf69bd204a5312d0ef/examples/orbit.gif" width="540" alt="A rocket crosses in front of and behind the rings of a planet."></a>
 </p>
 
 | Scene | What to learn | Output |
