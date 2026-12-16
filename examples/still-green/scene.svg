@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-duration="8">
+  <title>Still Green — a build bot celebrates too early</title>
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M0 48V0H48" fill="none" stroke="#122338" stroke-width="2" opacity=".1"/>
+    </pattern>
+    <path id="shine" d="M0 -38Q3 -3 30 0Q3 3 0 38Q-3 3 -30 0Q-3 -3 0 -38"/>
+    <g id="happy" fill="none" stroke="#6bffc8" stroke-width="19" stroke-linecap="round">
+      <path d="M-106 -9L-80 -34L-54 -9M54 -9L80 -34L106 -9"/>
+      <path d="M-40 22Q0 71 40 22"/>
+    </g>
+    <g id="blank" fill="#fcae83">
+      <circle cx="-80" cy="-15" r="13"/><circle cx="80" cy="-15" r="13"/>
+      <path d="M-36 35H36" stroke="#fcae83" stroke-width="12"/>
+    </g>
+  </defs>
+  <rect id="back" width="1280" height="720" fill="#acf6da"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <g id="party" fill="#fffef0" stroke="#122338" stroke-width="5">
+    <use href="#shine" x="95" y="223"/><use href="#shine" x="506" y="135"/>
+    <use href="#shine" x="108" y="526"/><use href="#shine" x="560" y="479"/>
+  </g>
+  <ellipse cx="321" cy="578" rx="155" ry="17" fill="#101830" opacity=".15"/>
+  <g id="bot" stroke="#142036" stroke-width="12" stroke-linejoin="round">
+    <path d="M0 -120V-182"/>
+    <circle cy="-182" r="26" fill="#ff7643"/>
+    <rect x="-225" y="-43" width="450" height="91" rx="28" fill="#ff7643"/>
+    <rect x="-190" y="-125" width="380" height="270" rx="83" fill="#9486fc"/>
+    <rect x="-190" y="-137" width="380" height="256" rx="78" fill="#ffffee"/>
+    <rect x="-155" y="-96" width="310" height="178" rx="49" fill="#142036" stroke="none"/>
+    <use id="face" href="#happy" stroke="none"/>
+  </g>
+  <g fill="#142036" font-family="monospace" font-weight="bold">
+    <text id="setup" x="621" y="257" font-size="43">ME WHEN I SEE</text>
+    <text id="reveal" x="616" y="400" font-size="109" textLength="568" lengthAdjust="spacingAndGlyphs">0 FAILED</text>
+    <path d="M624 450H1179" stroke="#142036" stroke-width="10"/>
+  </g>
+  <script><![CDATA[
+    const get = id => document.getElementById(id);
+    const beats = [
+      [0, 'ME WHEN I SEE', '0 FAILED', '#acf6da'],
+      [4, 'TEST REPORT', '0 PASSED', '#ffcb9c'],
+      [4.5, 'TEST REPORT', '0 TESTS FOUND', '#ffcb9c'],
+      [6.25, 'ME ANYWAY', 'STILL GREEN.', '#acf6da']
+    ];
+    function pose(time) {
+      const [start, setup, reveal, color] = beats.findLast(beat => time >= beat[0]);
+      const dancing = time < 4 || time >= 6.25;
+      const beat = 2 * Math.PI * (time - start);
+      const lift = dancing ? 52 * Math.sin(beat) ** 2 : 0;
+      const tilt = dancing ? 10 * Math.sin(beat) : 0;
+      const scale = dancing ? 1 : 1 + .075 * (time - 4);
+      get('bot').setAttribute('transform', 'translate(320 ' + (394-lift) + ') rotate(' + tilt + ') scale(' + scale + ')');
+      get('face').setAttribute('href', dancing ? '#happy' : '#blank');
+      get('party').setAttribute('opacity', dancing ? .68 + .32 * Math.cos(beat) : 0);
+      get('back').setAttribute('fill', color);
+      get('setup').textContent = setup;
+      get('reveal').textContent = reveal;
+    }
+    let preview;
+    function play(ms) {
+      pose(ms / 1000 % 8);
+      preview = requestAnimationFrame(play);
+    }
+    window.renderFrame = ({time}) => {
+      cancelAnimationFrame(preview);
+      pose(time);
+    };
+    play(0);
+  ]]></script>
+</svg>
