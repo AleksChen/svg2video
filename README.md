@@ -19,7 +19,7 @@ Built for developers and AI coding agents.
 
 **0 FAILED.** Cue the confetti. Then the test runner reports **0 TESTS FOUND.**
 
-[Use a photo](#from-one-image-to-a-meme-video) · [Remix in code](#remix-without-an-agent) · [Run demo](#quick-start)
+[More Doge memes](#doge-remixes) · [Make your own](#from-one-image-to-a-meme-video) · [Run demo](#quick-start)
 
 </div>
 
@@ -109,6 +109,18 @@ npx svg2video render scene.svg out/movie.mp4
 | Check the render environment | `npx svg2video doctor` |
 | Add an audio track | `npx svg2video scene.svg out/movie.mp4 --audio music.wav` |
 | Pin the demo to a specific release | `npx svg2video@0.1.0 demo` |
+
+## Doge remixes
+
+One sticker, three developer stories. Each scene runs for eight seconds. **Select a preview to download the MP4 with sound.**
+
+| Bug fix | Cloud bill | First sale |
+| :---: | :---: | :---: |
+| [![Doge fixes one bug and gets surrounded by 27 more](https://github.com/AleksChen/svg2video/releases/download/doge-trio/bug.gif)](https://github.com/AleksChen/svg2video/releases/download/doge-trio/bug.mp4) | [![Doge rides a rocket to a million users, sees the bill and retreats to localhost](https://github.com/AleksChen/svg2video/releases/download/doge-trio/bill.gif)](https://github.com/AleksChen/svg2video/releases/download/doge-trio/bill.mp4) | [![Doge celebrates a $9.99 sale and gets a message from Mom](https://github.com/AleksChen/svg2video/releases/download/doge-trio/mom.gif)](https://github.com/AleksChen/svg2video/releases/download/doge-trio/mom.mp4) |
+
+[Download all three with sound](https://github.com/AleksChen/svg2video/releases/download/doge-trio/trio.mp4) · [Remix in code](#remix-without-an-agent)
+
+**Try the timing trick.** Freeze the action at 3 seconds. Reveal the result at 3.55 seconds. In *First sale*, hold the sender’s name back for one more second. That extra beat turns a payment notification into the punchline.
 
 ## From one image to a meme video
 
